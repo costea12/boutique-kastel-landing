@@ -6317,6 +6317,10 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://kastelboutique.ro/produs/caramele-riesen-231g-4014400924008/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://kastelboutique.ro/produs/caramele-schoko-toffees-352gr-4014400937190/</loc>
     <priority>0.6</priority>
   </url>
@@ -7194,6 +7198,10 @@
   </url>
   <url>
     <loc>https://kastelboutique.ro/produs/bvl-man-wood-essence-edp-100ml-15-ml-783320423444/</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kastelboutique.ro/produs/ferrero-pocket-coffee-tableta-90g-8000500465370/</loc>
     <priority>0.6</priority>
   </url>
 </urlset>
