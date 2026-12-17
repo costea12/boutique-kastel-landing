@@ -2761,6 +2761,9 @@ body.age-gate-lock { overflow: hidden; }
 }
 .admin-order-customer { font-size: 0.88rem; color: var(--ink); margin-bottom: 0.3rem; }
 .admin-order-shipping { font-size: 0.82rem; color: var(--ink-soft); margin-bottom: 0.6rem; }
+.admin-order-payment { font-size: 0.82rem; color: var(--ink-soft); margin: -0.3rem 0 0.6rem; }
+.admin-order-payment .is-ok { color: #2e7d32; font-weight: 600; }
+.admin-order-payment .is-error { color: #c62828; font-weight: 600; }
 .admin-order-awb-line { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem; }
 .admin-order-awb { font-size: 0.78rem; color: var(--ink-soft); }
 .admin-order-awb.is-ok { color: #3a7a4f; font-weight: 600; }

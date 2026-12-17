@@ -133,11 +133,19 @@
         + '</div>'
         + '<div class="admin-order-customer">' + escapeHtml(o.customerName || '') + ' &middot; ' + escapeHtml(o.customerEmail || '') + '</div>'
         + '<div class="admin-order-shipping">' + shipping + '</div>'
+        + '<div class="admin-order-payment">' + paymentLabel(o) + '</div>'
         + '<div class="admin-order-awb-line">' + awbLine + '</div>'
         + '<ul class="admin-order-items">' + items + '</ul>'
         + orderEditLine(doc.id, o, status)
         + '</div>';
     }).join('');
+  }
+
+  function paymentLabel(o) {
+    if (o.paymentMethod !== 'card') return 'Plată: ramburs (la livrare)';
+    if (o.paymentStatus === 'paid') return '<span class="is-ok">Plată: card, achitată</span>';
+    if (o.paymentStatus === 'failed') return '<span class="is-error">Plată: card, eșuată</span>';
+    return 'Plată: card, în așteptare';
   }
 
   const UPDATE_STATUS_ENDPOINT = 'https://boutique-kastel-api.vercel.app/api/update-order-status';

@@ -59,11 +59,7 @@ exports.netopiaIpn = onRequest({ secrets: [NETOPIA_PRIVATE_KEY] }, async (req, r
       paymentStatus: paid ? 'paid' : 'failed',
       paymentConfirmedAt: admin.firestore.FieldValue.serverTimestamp(),
       paymentErrorCode: errorCode ?? null,
-      // A paid order also moves out of "noua" so it shows up as confirmed
-      // in the admin panel without the owner having to manually check it,
-      // but never overwrite a status the owner already advanced further
-      // (livrata/anulata) - only bump it off the initial "noua".
-      ...(paid ? { status: 'confirmata' } : {}),
+      // Status stays "noua": the owner confirms orders herself.
     });
 
     // NETOPIA expects a specific XML acknowledgment or it will retry the
